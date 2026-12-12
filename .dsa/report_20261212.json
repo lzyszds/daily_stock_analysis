@@ -1,0 +1,1105 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T03:08:50+00:00",
+  "stocks": [
+    {
+      "code": "MU",
+      "name": "Micron Technology, Inc.",
+      "reportType": "simple",
+      "sentimentScore": 48,
+      "trendPrediction": "震荡",
+      "operationAdvice": "观望",
+      "action": "watch",
+      "actionLabel": "观望",
+      "confidenceLevel": "中",
+      "currentPrice": 756.75,
+      "changePct": 6.62,
+      "modelUsed": "deepseek-flash",
+      "analysisSummary": "美光科技单日大涨6.62%至756.75元，但MA5(709.77)仍低于MA10(717.86)，不构成多头排列，MA5乖离率+6.62%远超5%红线，且量能仅昨日0.93倍，属价涨量平。低PE与强业绩是基本面亮点，但技术面尚未确认，盘后阶段按纪律观望，等回踩718一线。",
+      "keyPoints": "MA5<MA10不构成多头排列，MA5乖离+6.62%超5%严禁追高，涨6.62%但量能仅0.93倍属价涨量平，动态PE 10.18倍估值不高且ROE 88.26%业绩强劲，回踩718（MA10）缩量企稳才是介入点",
+      "riskWarning": "①乖离率超标，追高即面临均值回归回撤风险；②价涨量不增，单日长阳有冲高回落可能；③均线为弱势空头/缠绕结构，趋势强度仅40/100；④筹码数据缺失，无法评估获利盘抛压；⑤存储行业周期性强，ROE 88.26%的高盈利存在周期见顶回落风险；⑥近3日无可核实新闻，减持/监管等事件风险无法排除。",
+      "newsSummary": "近3日检索结果仅返回无明确发布日期的百科类背景条目（关联度34，降级为背景新闻），无带日期的个股实质新闻，按时间规则全部忽略；消息面暂无可用增量信息。",
+      "dashboard": {
+        "core_conclusion": {
+          "one_sentence": "乖离率6.62%严重超标，严禁追高，等回踩718一线",
+          "signal_type": "🟡持有观望",
+          "time_sensitivity": "本周内",
+          "position_advice": {
+            "no_position": "空仓者：今日大涨6.62%后绝不追高，等回踩MA10（717.86）附近缩量企稳再考虑轻仓试探，未回踩则继续观望。",
+            "has_position": "持仓者：可继续持有观察，把止盈上移至718一线（MA10），跌破698（MA20）坚决减仓离场，不因单日暴涨追加仓位。"
+          }
+        },
+        "data_perspective": {
+          "trend_status": {
+            "ma_alignment": "弱势空头/缠绕：MA5(709.77) < MA10(717.86)，仅MA10≥MA20(698.21)，不构成MA5>MA10>MA20多头排列",
+            "is_bullish": false,
+            "trend_score": 40
+          },
+          "price_position": {
+            "current_price": 756.75,
+            "ma5": 709.77,
+            "ma10": 717.86,
+            "ma20": 698.21,
+            "bias_ma5": 6.62,
+            "bias_status": "危险",
+            "support_level": 717.86,
+            "resistance_level": 764.42
+          },
+          "volume_analysis": {
+            "volume_ratio": null,
+            "volume_status": "平量",
+            "turnover_rate": null,
+            "volume_meaning": "价格大涨6.62%但成交量为昨日0.93倍，属于“价涨量不增”的背离结构，上涨缺乏量能确认，追高性价比低。"
+          },
+          "chip_structure": {},
+          "chip_unavailable_reason": "筹码分布未启用或数据源暂不可用，未纳入筹码判断。"
+        },
+        "intelligence": {
+          "latest_news": "近3日未检索到带明确发布日期的有效个股新闻，仅返回无日期的百科类背景内容，已按时间规则忽略；消息面暂无可用增量信息。",
+          "risk_alerts": [
+            "技术风险：乖离率+6.62%（MA10乖离+5.42%），超过5%红线，属明确追高禁区",
+            "量价风险：涨6.62%但量能仅昨日0.93倍，未放量确认，存在冲高回落可能",
+            "事件风险：近3日无带日期新闻可查，减持/处罚/业绩变脸等无法排除（数据缺失，无法判断）"
+          ],
+          "positive_catalysts": [
+            "估值面：动态PE仅10.18倍，PB 6.19倍，相较其盈利体量估值不高",
+            "基本面：最近报告期（2026-08-31）营收1331.88亿、归母净利377.01亿、经营现金流439.73亿，ROE 88.26%，盈利质量强劲"
+          ],
+          "earnings_outlook": "仅能从结构化财报字段确认最近报告期（2026-08-31）业绩：营收1331.88亿、净利377.01亿，经营现金流439.73亿，ROE 88.26%。缺乏带日期的业绩预告/快报，未来季度指引无法判断；需警惕存储周期高ROE对应的盈利见顶风险。",
+          "sentiment_summary": "消息面真空，技术面单日急涨但量能未跟，情绪偏多但缺乏事件支撑。"
+        },
+        "battle_plan": {
+          "sniper_points": {
+            "ideal_buy": "理想买入点：718.00元附近（回踩MA10=717.86缩量获支撑）",
+            "secondary_buy": "次优买入点：709.80元附近（回踩MA5=709.77，且需MA5重新上穿MA10）",
+            "stop_loss": "止损位：695.00元（跌破MA20=698.21约1%确认无效，对应现价约-8.2%）",
+            "take_profit": "目标位：764.42元（今日高点），有效突破后看800元整数关口"
+          },
+          "position_strategy": {
+            "suggested_position": "建议仓位：0-1成（观望为主，确认回踩后再轻仓）",
+            "entry_plan": "第一批不建仓；若回踩718附近缩量止跌，可先入1成试仓；若随后MA5上穿MA10并放量突破764.42，再加至2成。",
+            "risk_control": "单笔止损纪律：跌破695元无条件离场；不追高、不在放量长阳末端加仓；持仓期间以MA10为移动止盈线。"
+          },
+          "action_checklist": [
+            "❌ 检查项1：多头排列——MA5(709.77)<MA10(717.86)，仅MA10≥MA20，不满足MA5>MA10>MA20",
+            "❌ 检查项2：乖离率合理——+6.62%＞5%红线，严禁追高（非强势多头，不予放宽）",
+            "⚠️ 检查项3：量能配合——涨6.62%但量能为昨日0.93倍，属价涨量平，未获放量确认",
+            "⚠️ 检查项4：无重大利空——近3日无可核实带日期新闻，无法判断",
+            "⚠️ 检查项5：筹码健康——筹码分布数据缺失，无法判断",
+            "✅ 检查项6：PE估值合理——动态PE 10.18倍、PB 6.19倍，估值压力不大（周期股需防盈利见顶）"
+          ]
+        },
+        "phase_decision": {
+          "phase_context": {
+            "phase": "postmarket",
+            "market": "us",
+            "market_local_time": "2026-12-11T22:03:16.257330-05:00",
+            "session_date": "2026-12-11",
+            "effective_daily_bar_date": "2026-12-11",
+            "is_trading_day": true,
+            "is_market_open_now": false,
+            "is_partial_bar": false,
+            "minutes_to_open": null,
+            "minutes_to_close": null,
+            "trigger_source": "cli",
+            "analysis_intent": "auto",
+            "warnings": []
+          },
+          "action_window": "盘后复盘",
+          "immediate_action": "禁止追高",
+          "watch_conditions": [
+            "下一交易日开盘是否高开低走、回踩718附近（MA10）并缩量止跌",
+            "MA5(709.77)能否上穿MA10(717.86)修复均线结构，形成真多头排列",
+            "能否放量（量比>1.2）突破今日高点764.42，否则视为假突破"
+          ],
+          "next_check_time": "2026-12-14（下一交易日）美东时间09:30开盘及10:00首个小时量能确认",
+          "confidence_reason": "行情为fallback降级源、技术面为partial且含盘中叠加数据、筹码缺失，故置信度只能给“中”，不给“高”。",
+          "data_limitations": [
+            "行情块为fallback降级数据源（realtime_provider_fallback），实时性受限",
+            "技术面为partial（intraday_realtime_overlay），量比、换手率缺失",
+            "筹码分布缺失（chip_distribution_missing），获利比例/集中度/平均成本无法判断",
+            "新闻仅返回无日期背景条目，事件面无法验证",
+            "quote: fallback"
+          ]
+        },
+        "signal_attribution": {
+          "technical_indicators": 31,
+          "news_sentiment": 6,
+          "fundamentals": 38,
+          "market_conditions": 25,
+          "strongest_bullish_signal": "价格重回MA10/MA20上方，动态PE仅10.18倍，基本面盈利强劲",
+          "strongest_bearish_signal": "MA5乖离率+6.62%严重超标且价涨量不增，严禁追高"
+        },
+        "decision_stability": {
+          "applied": false,
+          "reason": "资金流不可用，未使用资金流校准",
+          "capital_flow_status": "市场资金流服务暂不支持",
+          "current_price": 756.75,
+          "support": 717.86,
+          "resistance": 764.42,
+          "capital_flow_bias": "unavailable"
+        },
+        "sentiment_score": 48,
+        "operation_advice": "观望",
+        "decision_type": "hold"
+      },
+      "plan": {
+        "idealBuy": 718.0,
+        "secondaryBuy": 709.8,
+        "stopLoss": 695.0,
+        "takeProfit": 764.42
+      },
+      "createdAt": "2026-12-12 03:04:49.781519"
+    },
+    {
+      "code": "SNDK",
+      "name": "Sandisk Corporation",
+      "reportType": "simple",
+      "sentimentScore": 42,
+      "trendPrediction": "震荡",
+      "operationAdvice": "观望",
+      "action": "watch",
+      "actionLabel": "观望",
+      "confidenceLevel": "中",
+      "currentPrice": 85.58999633789062,
+      "changePct": 0.19,
+      "modelUsed": "claude-smart-ops",
+      "analysisSummary": "闪迪收85.59美元微涨0.19%，但MA5<MA10且跌破MA20(91.45)，呈弱势空头，量能平量、筹码数据缺失、近3日无实质催化。虽PE偏低，技术未转强，属逆势整理，宜观望等待站回均线再介入。",
+      "keyPoints": "弱势空头未成形多头排列, 收盘跌破MA20, 负乖离-3.80%安全但为走弱, 量能平量承接一般, 动态PE5.55倍但周期高位盈利",
+      "riskWarning": "NAND闪存周期回落风险、分拆后ROE异常偏高提示净资产偏薄、筹码与实时量能数据缺失、跌破82.62支撑将打开下行空间。",
+      "newsSummary": "近3日（截至2026-12-11）主要为官网产品页与电商渠道常规营销信息，无实质业绩、订单或政策增量消息。",
+      "dashboard": {
+        "core_conclusion": {
+          "one_sentence": "跌破MA20弱势整理，暂不追买，等站回MA5且放量再谈",
+          "signal_type": "🟡持有观望",
+          "time_sensitivity": "本周内",
+          "position_advice": {
+            "no_position": "空仓者：暂不入场，等待价格重新站上MA5(88.97)并放量收复MA20(91.45)后再评估；若缩量回踩82.62前低企稳，可0.5成轻仓试错，止损82.50。",
+            "has_position": "持仓者：已在MA20下方，建议降仓观望，保留底仓跟踪；反抽至88.97-91.45一带如量能不配合则逢高减仓，跌破82.62止损离场。"
+          }
+        },
+        "data_perspective": {
+          "trend_status": {
+            "ma_alignment": "MA5(88.97)低于MA10(92.22)，MA10略高于MA20(91.45)，整体呈弱势空头，未形成MA5>MA10>MA20的多头排列",
+            "is_bullish": false,
+            "trend_score": 40
+          },
+          "price_position": {
+            "current_price": 85.59,
+            "ma5": 88.97,
+            "ma10": 92.22,
+            "ma20": 91.45,
+            "bias_ma5": -3.8,
+            "bias_status": "安全",
+            "support_level": 82.62,
+            "resistance_level": 91.45
+          },
+          "volume_analysis": {
+            "volume_ratio": null,
+            "volume_status": "平量",
+            "turnover_rate": null,
+            "volume_meaning": "成交量约0.93倍于昨日，价格微涨0.19%，属缩量小幅反抽，抛压略有减轻但承接意愿有限，量能未确认反转。"
+          },
+          "chip_structure": {},
+          "chip_unavailable_reason": "筹码分布未启用或数据源暂不可用，未纳入筹码判断。"
+        },
+        "intelligence": {
+          "latest_news": "2026-12-11 出现多条Sandisk官网、产品页与京东旗舰店页面信息，均为常规产品营销内容，无实质经营、订单或财务增量信息。",
+          "risk_alerts": [
+            "财务口径（数据日期2026-09-30）：ROE显示141.17%，分拆后净资产基数偏薄，动态PE仅5.55倍或对应NAND周期高位盈利，需防周期回落导致业绩与估值双杀",
+            "技术面（2026-12-11收盘）：收于85.59美元，位于MA20(91.45)下方，MA5<MA10呈弱势空头，趋势尚未转强"
+          ],
+          "positive_catalysts": [
+            "产品动态（2026-12-11）：官网提及EN610车规级NVMe SSD，属常规产品展示，非重大订单，仅供参考，不构成买入依据"
+          ],
+          "earnings_outlook": "基于2026-09-30报告期：营业收入约289.71亿美元、归母净利润约81.01亿美元、经营现金流约63.63亿美元，盈利体量可观；但前瞻指引、业绩预告等数据缺失，无法判断下一季度趋势，需结合NAND闪存价格周期评估盈利可持续性。",
+          "sentiment_summary": "近3日无实质舆情催化，市场情绪中性偏谨慎，判断以技术面为主导。"
+        },
+        "battle_plan": {
+          "sniper_points": {
+            "ideal_buy": "暂不追买；待重新站稳MA5(88.97)且放量收复MA20(91.45)后再评估建仓",
+            "secondary_buy": "若缩量回踩82.62前低附近企稳，可0.5成小仓试探",
+            "stop_loss": "82.50（跌破今日低点82.62即离场）",
+            "take_profit": "第一目标91.45（MA20），第二目标92.22（MA10）"
+          },
+          "position_strategy": {
+            "suggested_position": "建议仓位：0-1成（空仓者暂0成，激进者可0.5成试错）",
+            "entry_plan": "分批建仓：现价不追；先观察是否在82.62-85.59区间缩量止跌，站回MA5后放量再补仓，回踩前低企稳则小仓试探。",
+            "risk_control": "严格止损82.50；反抽至91.45压力不放量则减仓；单只仓位不超过总仓1成，控制NAND周期波动风险。"
+          },
+          "action_checklist": [
+            "❌ 多头排列：MA5(88.97)<MA10(92.22)，未形成MA5>MA10>MA20",
+            "✅ 乖离率：-3.80%处于安全范围（为负乖离，属弱势回踩而非追高）",
+            "⚠️ 量能配合：约0.93倍平量，缩量小幅反抽，承接力度一般",
+            "✅ 无重大利空：近3日无减持、处罚或业绩变脸公告",
+            "❌ 筹码健康：筹码分布数据缺失，无法判断",
+            "⚠️ PE估值：动态PE 5.55倍偏低，但ROE异常偏高提示周期高位盈利，需谨慎"
+          ]
+        },
+        "phase_decision": {
+          "phase_context": {
+            "phase": "postmarket",
+            "market": "us",
+            "market_local_time": "2026-12-11T22:03:16.257330-05:00",
+            "session_date": "2026-12-11",
+            "effective_daily_bar_date": "2026-12-11",
+            "is_trading_day": true,
+            "is_market_open_now": false,
+            "is_partial_bar": false,
+            "minutes_to_open": null,
+            "minutes_to_close": null,
+            "trigger_source": "cli",
+            "analysis_intent": "auto",
+            "warnings": []
+          },
+          "action_window": "盘后复盘",
+          "immediate_action": "观察",
+          "watch_conditions": [
+            "下一交易日能否守住82.62前低不破",
+            "能否放量收复MA5(88.97)，进而挑战MA20(91.45)",
+            "NAND闪存价格与半导体板块整体资金流向是否转暖"
+          ],
+          "next_check_time": "下一交易日盘前/开盘（美东时间 2026-12-12 09:30）",
+          "confidence_reason": "数据质量82/100，但行情为fallback、技术面为partial（含盘中实时叠加）、筹码数据缺失，按规则置信度不得为高，故定为中。",
+          "data_limitations": [
+            "行情为降级数据源（realtime_provider_fallback）",
+            "技术指标部分可用（intraday_realtime_overlay）",
+            "筹码分布数据缺失（chip_distribution_missing），无法评估获利盘与集中度",
+            "quote: fallback",
+            "technical: partial"
+          ]
+        },
+        "signal_attribution": {
+          "technical_indicators": 43,
+          "news_sentiment": 7,
+          "fundamentals": 27,
+          "market_conditions": 23,
+          "strongest_bullish_signal": "价格负乖离-3.80%已消化部分抛压，动态PE处于偏低区间",
+          "strongest_bearish_signal": "收盘跌破MA20且MA5<MA10弱势空头排列"
+        },
+        "decision_stability": {
+          "applied": false,
+          "reason": "资金流不可用，未使用资金流校准",
+          "capital_flow_status": "市场资金流服务暂不支持",
+          "current_price": 85.58999633789062,
+          "support": 82.62,
+          "resistance": 91.45,
+          "capital_flow_bias": "unavailable"
+        },
+        "sentiment_score": 42,
+        "operation_advice": "观望",
+        "decision_type": "hold"
+      },
+      "plan": {
+        "idealBuy": null,
+        "secondaryBuy": 0.5,
+        "stopLoss": 82.5,
+        "takeProfit": 91.45
+      },
+      "createdAt": "2026-12-12 03:05:25.900223"
+    },
+    {
+      "code": "NVDA",
+      "name": "NVIDIA Corporation",
+      "reportType": "simple",
+      "sentimentScore": 35,
+      "trendPrediction": "看空",
+      "operationAdvice": "减仓",
+      "action": "reduce",
+      "actionLabel": "减仓",
+      "confidenceLevel": "中",
+      "currentPrice": 127.52999877929688,
+      "changePct": 1.56,
+      "modelUsed": "claude-smart-ops",
+      "analysisSummary": "NVDA收127.53美元涨1.56%，但MA5<MA10<MA20空头排列，趋势强度仅10分，价格远低于MA10/MA20，属下跌中平量反弹。乖离率-1.39%虽在安全区，但严进策略下空头排列坚决不碰，评级减仓。基本面与低估值偏多，但技术面尚未确认。",
+      "keyPoints": "空头排列趋势强度仅10分,平量反弹量能不足,RSI 32.1弱势超跌,动态PE约13.7倍估值偏低,筹码数据缺失无法判断",
+      "riskWarning": "趋势性风险显著：均线空头发散、价格处于所有均线下方，反弹缺乏量能配合，易二次探底；跌破123.88将打开更大下行空间。筹码数据缺失，无法评估获利回吐压力。",
+      "newsSummary": "近3日新闻以公司官网介绍、驱动下载等背景信息为主（2026-12-11、2026-12-10），未见业绩、合同或政策类实质公告，新闻对股价驱动力度有限。",
+      "dashboard": {
+        "core_conclusion": {
+          "one_sentence": "空头排列压制，反弹不追，持仓者逢高减仓",
+          "signal_type": "🔴卖出信号",
+          "time_sensitivity": "本周内",
+          "position_advice": {
+            "no_position": "空仓者建议：不买入。股价位于MA5/MA10/MA20下方且均线空头发散，趋势未反转，等待站上MA5(129.33)并放量后再评估。",
+            "has_position": "持仓者建议：逢反弹减仓，控制仓位至3成以下；若跌破今日低点123.88则进一步止损离场，不做下跌途中补仓。"
+          }
+        },
+        "data_perspective": {
+          "trend_status": {
+            "ma_alignment": "空头排列（MA5 129.33 < MA10 139.65 < MA20 145.56），均线发散下行",
+            "is_bullish": false,
+            "trend_score": 10
+          },
+          "price_position": {
+            "current_price": 127.53,
+            "ma5": 129.33,
+            "ma10": 139.65,
+            "ma20": 145.56,
+            "bias_ma5": -1.39,
+            "bias_status": "安全",
+            "support_level": 123.88,
+            "resistance_level": 129.33
+          },
+          "volume_analysis": {
+            "volume_ratio": null,
+            "volume_status": "平量",
+            "turnover_rate": null,
+            "volume_meaning": "成交量约为昨日1.01倍，属平量反弹，未出现放量承接，反弹力度和可信度有限，量比与换手率数据缺失，无法进一步判断"
+          },
+          "chip_structure": {},
+          "chip_unavailable_reason": "筹码分布未启用或数据源暂不可用，未纳入筹码判断。"
+        },
+        "intelligence": {
+          "latest_news": "【最新消息】近3日可确认日期的新闻主要为公司官网介绍类信息（2026-12-11、2026-12-10），未见实质性业绩、合同或政策公告，缺少可驱动股价的新催化。",
+          "risk_alerts": [
+            "技术风险（2026-12-11）：股价位于MA5/MA10/MA20下方，均线空头发散，中期趋势转弱，不宜做多",
+            "超跌反弹风险（2026-12-11）：RSI仅32.1处弱势区，反弹缺乏量能配合，易出现二次探底"
+          ],
+          "positive_catalysts": [
+            "估值缓冲（2026-12-11）：动态市盈率约13.7倍，显著低于历史高估值区间，中期下行空间或受一定约束",
+            "超跌迹象（2026-12-11）：RSI 32.1接近超卖，今日反弹1.56%，存在技术性修复可能（事件先行、技术待确认）"
+          ],
+          "earnings_outlook": "最近报告期2026-07-31：营业收入约3618亿美元、归母净利润约597亿美元、ROE约117%，基本面仍强；但数据来自结构化财报字段，缺少最新业绩预告与指引，无法判断下季边际变化。",
+          "sentiment_summary": "舆情以公司背景类信息为主，缺乏实质催化，整体情绪偏中性偏谨慎。"
+        },
+        "battle_plan": {
+          "sniper_points": {
+            "ideal_buy": "当前不建议买入；唯有站稳MA5 129.33且放量方可轻仓试探，否则不设买点",
+            "secondary_buy": "次优观察点：放量收复MA10 139.65并回踩不破，才具备趋势修复意义",
+            "stop_loss": "止损位：123.88元（今日低点，约-2.9%）；跌破则趋势进一步恶化",
+            "take_profit": "反弹目标位：139.65元（MA10附近，约+9.5%），到位仍以减仓为主"
+          },
+          "position_strategy": {
+            "suggested_position": "建议仓位：0-3成（空仓者0成，持仓者降至3成以下）",
+            "entry_plan": "不在空头排列中建仓；等待均线由空头转缠绕、再转MA5>MA10>MA20多头排列后，回踩MA5缩量企稳再分批介入。",
+            "risk_control": "严格以123.88为止损线；反弹至MA5/MA10遇阻且放量下跌即减仓，不逆势补仓，单笔仓位不超过3成。"
+          },
+          "action_checklist": [
+            "❌ 检查项1：多头排列——当前为空头排列（MA5<MA10<MA20），不满足",
+            "✅ 检查项2：乖离率——MA5乖离-1.39%，处安全范围",
+            "⚠️ 检查项3：量能配合——平量反弹（约1.01倍），未放量承接",
+            "⚠️ 检查项4：无重大利空——近3日未见减持/处罚/业绩变脸，但趋势性利空明确",
+            "⚠️ 检查项5：筹码健康——筹码数据缺失，无法判断",
+            "✅ 检查项6：PE估值——动态PE约13.7倍，估值不高"
+          ]
+        },
+        "phase_decision": {
+          "phase_context": {
+            "phase": "postmarket",
+            "market": "us",
+            "market_local_time": "2026-12-11T22:03:16.257330-05:00",
+            "session_date": "2026-12-11",
+            "effective_daily_bar_date": "2026-12-11",
+            "is_trading_day": true,
+            "is_market_open_now": false,
+            "is_partial_bar": false,
+            "minutes_to_open": null,
+            "minutes_to_close": null,
+            "trigger_source": "cli",
+            "analysis_intent": "auto",
+            "warnings": []
+          },
+          "action_window": "盘后复盘",
+          "immediate_action": "止损止盈预警",
+          "watch_conditions": [
+            "能否放量站上MA5 129.33，是短期企稳第一确认",
+            "是否守住今日低点123.88，跌破则确认趋势继续下探",
+            "RSI能否回升脱离32.1弱势区，判断反弹是否成立"
+          ],
+          "next_check_time": "下一交易日（2026-12-14）盘前及开盘30分钟内",
+          "confidence_reason": "行情为fallback降级、技术指标partial且含盘中叠加、筹码数据缺失，数据质量受限，故置信度定为中。",
+          "data_limitations": [
+            "行情源为fallback，实时性可能不足",
+            "技术指标partial，含盘中实时叠加，量比/换手率缺失",
+            "筹码分布缺失，无法评估获利盘与集中度",
+            "quote: fallback",
+            "technical: partial"
+          ]
+        },
+        "signal_attribution": {
+          "technical_indicators": 56,
+          "news_sentiment": 4,
+          "fundamentals": 16,
+          "market_conditions": 24,
+          "strongest_bullish_signal": "RSI 32.1超跌后日内反弹1.56%",
+          "strongest_bearish_signal": "均线空头发散，股价远低于MA10/MA20"
+        },
+        "decision_stability": {
+          "applied": false,
+          "reason": "资金流不可用，未使用资金流校准",
+          "capital_flow_status": "市场资金流服务暂不支持",
+          "current_price": 127.52999877929688,
+          "support": 123.88,
+          "resistance": 129.33,
+          "capital_flow_bias": "unavailable"
+        },
+        "sentiment_score": 35,
+        "operation_advice": "减仓",
+        "decision_type": "sell"
+      },
+      "plan": {
+        "idealBuy": 129.33,
+        "secondaryBuy": 139.65,
+        "stopLoss": 123.88,
+        "takeProfit": 139.65
+      },
+      "createdAt": "2026-12-12 03:05:54.303226"
+    },
+    {
+      "code": "MSFT",
+      "name": "Microsoft Corporation",
+      "reportType": "simple",
+      "sentimentScore": 42,
+      "trendPrediction": "看空",
+      "operationAdvice": "观望",
+      "action": "watch",
+      "actionLabel": "观望",
+      "confidenceLevel": "中",
+      "currentPrice": 439.9100036621094,
+      "changePct": -0.38,
+      "modelUsed": "claude-smart-ops",
+      "analysisSummary": "MSFT收439.91元跌0.38%，MA5/MA10/MA20呈空头排列且股价运行于全部均线下方，趋势评分仅25/100。乖离率-3.31%虽处安全区，但属下跌乖离而非健康回踩；量能平量、筹码数据缺失、近3日无有效消息催化。估值PE22.96倍与ROE34.2%构成中期支撑，属'基本面偏多、技术面尚未确认'，短期以观望为主，等待收复MA5或430元支撑确认。",
+      "keyPoints": "空头排列跌破MA20，趋势评分25/100极度偏弱，RSI 30.2超卖存反弹需求，PE 22.96倍估值不贵但技术未确认，近3日消息真空无催化",
+      "riskWarning": "股价位于MA5/MA10/MA20下方，均线向下发散，属典型下降通道；若收盘跌破435.70元前低并失守430元，将打开进一步下行空间。筹码分布缺失、量比与换手率不可用，资金面判断存在盲区；行情为降级数据，实际成交价可能有偏差。任何超卖反弹均属反抽性质，不宜当作趋势反转对待。",
+      "newsSummary": "近3日（2026-12-09至2026-12-11）无带明确发布日期的有效公司新闻或机构研报。检索结果均为微软官网产品页、账户登录页等静态页面（日期2023-11-07），已超出时间窗口，按规则不予采信。消息面整体处于真空状态。",
+      "dashboard": {
+        "core_conclusion": {
+          "one_sentence": "空头排列跌破MA20，反弹未确认前不抄底，观望等右侧信号",
+          "signal_type": "🟡持有观望",
+          "time_sensitivity": "本周内",
+          "position_advice": {
+            "no_position": "空仓者不建议在此位置抄底。空头排列＋股价位于MA5/MA10/MA20下方，趋势尚未修复；等待收复MA5（约455元）并放量确认，或回踩430–435元区间出现缩量止跌阳线后再轻仓试探（不超过1–2成）。",
+            "has_position": "持仓者以持有观察为主，但需严格执行纪律：若收盘有效跌破430元，减仓一半以上；反弹至MA10（约463元）附近若量能不配合，可先减掉1/3锁定资金，待趋势转多再接回。"
+          }
+        },
+        "data_perspective": {
+          "trend_status": {
+            "ma_alignment": "空头排列（MA5 454.97 < MA10 463.12 < MA20 481.89），均线向下发散",
+            "is_bullish": false,
+            "trend_score": 25
+          },
+          "price_position": {
+            "current_price": 439.91,
+            "ma5": 454.97,
+            "ma10": 463.12,
+            "ma20": 481.89,
+            "bias_ma5": -3.31,
+            "bias_status": "安全",
+            "support_level": 435.7,
+            "resistance_level": 454.97
+          },
+          "volume_analysis": {
+            "volume_ratio": null,
+            "volume_status": "平量",
+            "turnover_rate": null,
+            "volume_meaning": "量比与换手率数据缺失，无法判断主动资金强弱；仅从成交量看为昨日1.04倍的平量下跌，未见恐慌性放量抛售，但也无放量承接，属弱势阴跌格局"
+          },
+          "chip_structure": {},
+          "chip_unavailable_reason": "筹码分布未启用或数据源暂不可用，未纳入筹码判断。"
+        },
+        "intelligence": {
+          "latest_news": "近3日（2026-12-09至2026-12-11）未检索到带明确发布日期的有效公司新闻，搜索结果多为微软官网产品页与登录页（日期为2023-11-07），超出时间窗口，一律不作为分析依据。",
+          "risk_alerts": [
+            "技术面风险（2026-12-11）：MA5<MA10<MA20空头排列，股价跌破MA20约8.7%，中期趋势转弱",
+            "技术面风险（2026-12-11）：系统趋势评分仅25/100、RSI 30.2弱势区，尚无企稳信号",
+            "数据风险（2026-12-11）：行情为降级数据、技术指标部分可用、筹码分布缺失，判断置信度受限"
+          ],
+          "positive_catalysts": [
+            "估值面（2026-12-11）：动态PE约22.96倍、PB约6.94倍，相对微软历史估值区间偏低，具备中长期配置吸引力",
+            "盈利质量（2026-12-11）：ROE约34.2%，最近报告期经营现金流约580亿美元，现金创造力稳健",
+            "超卖修复（2026-12-11）：股价较MA5乖离-3.31%、RSI 30.2进入弱势超卖区，存在技术性反弹需求"
+          ],
+          "earnings_outlook": "最近报告期（2026-09-30）营业收入约3464.4亿美元、归母净利润约366.3亿美元，ROE 34.2%，TTM股息率0.84%，盈利与现金流质量稳健。但本次未见新的业绩预告或快报，未来指引数据缺失，无法判断边际变化。",
+          "sentiment_summary": "消息面处于真空状态，缺乏近3日有效催化，情绪主要由技术性弱势与超卖反弹预期的拉锯主导。"
+        },
+        "battle_plan": {
+          "sniper_points": {
+            "ideal_buy": "理想买入点：455.00元附近（需放量收复MA5并站稳，属右侧确认买入，非当前价追入）",
+            "secondary_buy": "次优买入点：432.00–435.70元区间（前低支撑带出现缩量止跌阳线方可轻仓试探）",
+            "stop_loss": "止损位：430.00元（跌破今日低点435.70并失守430整数关口，或较买入价回撤5%无条件离场）",
+            "take_profit": "目标位：第一目标463.00元（MA10）、第二目标482.00元（MA20）"
+          },
+          "position_strategy": {
+            "suggested_position": "建议仓位：0成（空仓者）；持仓者降至3成以内观察仓",
+            "entry_plan": "当前不符合多头排列买入条件，不建仓。若后续放量收复MA5并回踩不破，可先建1成试仓；站稳MA10后加至3成；趋势转多头（MA5>MA10）再提升至5成。",
+            "risk_control": "单笔最大亏损控制在总资金2%以内；收盘跌破430元一律执行减仓，不因超卖而扛单；反弹至MA10/MA20受压且量能萎缩时不加仓、只减仓。"
+          },
+          "action_checklist": [
+            "❌ 检查项1：多头排列——当前MA5<MA10<MA20，明确空头排列，不满足做多前提",
+            "✅ 检查项2：乖离率——较MA5为-3.31%，处于安全范围（无追高风险，但属下跌乖离而非回踩支撑）",
+            "⚠️ 检查项3：量能配合——量比/换手率缺失，成交量仅昨日1.04倍，平量下跌，无放量承接也无恐慌抛售",
+            "⚠️ 检查项4：重大利空——近3日无减持、处罚、业绩变脸等明确利空，但消息面为真空，缺乏正面催化",
+            "⚠️ 检查项5：筹码健康——筹码分布数据缺失，获利比例与集中度无法判断",
+            "✅ 检查项6：PE估值——动态PE约22.96倍、PB约6.94倍，相对历史区间不高，估值不构成风险"
+          ]
+        },
+        "phase_decision": {
+          "phase_context": {
+            "phase": "postmarket",
+            "market": "us",
+            "market_local_time": "2026-12-11T22:03:16.257330-05:00",
+            "session_date": "2026-12-11",
+            "effective_daily_bar_date": "2026-12-11",
+            "is_trading_day": true,
+            "is_market_open_now": false,
+            "is_partial_bar": false,
+            "minutes_to_open": null,
+            "minutes_to_close": null,
+            "trigger_source": "cli",
+            "analysis_intent": "auto",
+            "warnings": []
+          },
+          "action_window": "盘后复盘",
+          "immediate_action": "观察",
+          "watch_conditions": [
+            "下个交易日能否守住435.70元（今日低点）与430元整数关口，收盘跌破则转为减仓信号",
+            "能否放量收复MA5（约455元）并使MA5走平，这是空头排列缓解的第一信号",
+            "RSI能否从30.2低位回升并形成底背离结构",
+            "量比与换手率数据是否恢复，用以判断是否有资金进场承接"
+          ],
+          "next_check_time": "2026-12-14（周一）美股盘前，重点核对跳空方向与盘前量能",
+          "confidence_reason": "行情为fallback降级数据、技术指标为部分可用（含盘中实时叠加）、筹码分布完全缺失，按置信度规则不得给予高置信度，故定级为中。",
+          "data_limitations": [
+            "行情数据源降级（realtime_provider_fallback），收盘价与实时价格可能存在偏差",
+            "技术指标部分可用（intraday_realtime_overlay），量比、换手率、60日涨跌幅均为N/A",
+            "筹码分布缺失（chip_distribution_missing），无法评估获利盘与筹码集中度",
+            "quote: fallback",
+            "technical: partial"
+          ]
+        },
+        "signal_attribution": {
+          "technical_indicators": 44,
+          "news_sentiment": 6,
+          "fundamentals": 26,
+          "market_conditions": 24,
+          "strongest_bullish_signal": "RSI 30.2超卖＋股价回踩MA5附近（乖离-3.31%），存在技术性反弹需求",
+          "strongest_bearish_signal": "空头排列MA5<MA10<MA20且收盘价跌破MA20约8.7%，中期趋势明确走弱"
+        },
+        "decision_stability": {
+          "applied": false,
+          "reason": "资金流不可用，未使用资金流校准",
+          "capital_flow_status": "市场资金流服务暂不支持",
+          "current_price": 439.9100036621094,
+          "support": 435.7,
+          "resistance": 454.97,
+          "capital_flow_bias": "unavailable"
+        },
+        "sentiment_score": 42,
+        "operation_advice": "观望",
+        "decision_type": "hold"
+      },
+      "plan": {
+        "idealBuy": 455.0,
+        "secondaryBuy": 435.7,
+        "stopLoss": 430.0,
+        "takeProfit": 463.0
+      },
+      "createdAt": "2026-12-12 03:06:33.395200"
+    },
+    {
+      "code": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "reportType": "simple",
+      "sentimentScore": 45,
+      "trendPrediction": "震荡",
+      "operationAdvice": "观望",
+      "action": "watch",
+      "actionLabel": "观望",
+      "confidenceLevel": "中",
+      "currentPrice": 144.75999450683594,
+      "changePct": 3.98,
+      "modelUsed": "claude-smart-ops",
+      "analysisSummary": "SPCX收144.76元涨3.98%，放量2.34倍并站上全部均线，但MA5（137.06）仍低于MA10（137.13），未构成MA5>MA10>MA20多头排列；乖离率+5.62%已破5%红线，属典型追高位置。动态PE约603倍、PB约11.1倍估值极高，筹码数据缺失。近3日无公司级新闻，消息面真空。结论：不追高，等回踩137元一带缩量确认再轻仓。",
+      "keyPoints": "乖离率+5.62%超限严禁追高，MA5<MA10未成多头排列，放量2.34倍站上全部均线，动态PE约603倍估值极高，筹码与量比数据缺失",
+      "riskWarning": "①乖离率+5.62%已超5%红线，历史上此位置追高回撤概率高；②未形成多头排列，均线粘合随时可能二次走弱；③动态PE约603倍、PB约11.1倍，估值透支远期成长，业绩不及预期将放大跌幅；④筹码分布缺失，无法评估获利盘抛压与集中度；⑤行情为降级来源、技术为部分可用，价格与量能数据存在误差；⑥美股无涨跌停但有熔断机制，T+0与盘前盘后交易会放大隔夜跳空风险，需同步关注美联储政策与美元汇率波动。",
+      "newsSummary": "2026-12-11检索到13条结果，全部为Space.com、NASA等航天行业背景资讯及“space”词条解释，关联度评分均为0，未命中SPCX股票代码或公司全称，已按时间与相关性规则降级为背景新闻。近3日未发现减持、监管处罚、业绩变脸等公司级风险事件，同时也无合同、业绩预告等实质利好，消息面处于真空状态。",
+      "dashboard": {
+        "core_conclusion": {
+          "one_sentence": "乖离率5.6%超限且未成多头排列，禁止追高，等回踩MA5再议",
+          "signal_type": "🟡持有观望",
+          "time_sensitivity": "本周内",
+          "position_advice": {
+            "no_position": "空仓者建议：现价144.76元不予追高（偏离MA5达5.62%），等回踩137.0-138.0元区间（MA5/MA10粘合带）缩量止跌再轻仓试探，否则继续空仓等信号",
+            "has_position": "持仓者建议：已有浮盈可继续持有，把止盈上移至136.0元（MA20附近）作为保本线；若次日冲高至146.9-150元压力带出现放量滞涨，先减一半锁定利润"
+          }
+        },
+        "data_perspective": {
+          "trend_status": {
+            "ma_alignment": "弱势空头修复中：MA5（137.06）仍略低于MA10（137.13），但价格已站上全部均线，MA10≥MA20，均线整体呈粘合走平态势，尚未形成多头排列",
+            "is_bullish": false,
+            "trend_score": 40
+          },
+          "price_position": {
+            "current_price": 144.76,
+            "ma5": 137.06,
+            "ma10": 137.13,
+            "ma20": 135.97,
+            "bias_ma5": 5.62,
+            "bias_status": "危险",
+            "support_level": 136.6,
+            "resistance_level": 146.9
+          },
+          "volume_analysis": {
+            "volume_ratio": null,
+            "volume_status": "放量",
+            "turnover_rate": null,
+            "volume_meaning": "成交量2.20亿股、为昨日2.34倍，配合3.98%上涨属放量上涨，短线多头力量占优；但量比与换手率数据缺失，无法判断是主力进攻还是高位换手，需次日量能验证"
+          },
+          "chip_structure": {},
+          "chip_unavailable_reason": "筹码分布未启用或数据源暂不可用，未纳入筹码判断。"
+        },
+        "intelligence": {
+          "latest_news": "【最新消息】2026-12-11 检索到13条结果，均为Space.com、NASA等航天行业背景资讯及词语解释类内容，未命中SPCX公司代码或全称，本窗口内无可用于个股判断的公司级新闻",
+          "risk_alerts": [
+            "估值风险（无具体日期，属数据事实）：动态市盈率约603倍、市净率约11.1倍，显著高于市场平均，任何业绩不达预期都易引发估值杀",
+            "交易结构风险（无具体日期，属数据事实）：今日放量上涨后乖离率已达+5.62%，追高者面临均值回归风险",
+            "信息风险（2026-12-11）：近3日无公司级公告、无减持/处罚/业绩变脸类新闻命中，但也意味着缺乏可验证的利好支撑，消息面处于真空"
+          ],
+          "positive_catalysts": [
+            "行业景气背景（2026-12-11，行业背景类，非公司公告）：航天探索与NASA相关话题维持较高媒体热度，太空经济题材关注度延续",
+            "基本面体量（最近报告期2026-09-30）：营业收入320.43亿、归母净利润44.04亿、经营现金流96.31亿，经营性现金流为正且高于净利润，盈利质量尚可"
+          ],
+          "earnings_outlook": "最近报告期2026-09-30显示营收320.43亿、归母净利润44.04亿、经营现金流96.31亿，经营现金流/净利润约2.19倍，现金创造能力优于账面利润；但TTM股息率为0、无现金分红记录，且动态PE高达603倍，说明市场已把极高的远期成长预期计入价格，业绩稍有波动即会放大波动。本次数据包无最新业绩预告或快报，具体指引缺失，无法判断下季度方向。",
+          "sentiment_summary": "消息面真空、以行业背景新闻为主，舆情中性偏热但缺乏个股催化"
+        },
+        "battle_plan": {
+          "sniper_points": {
+            "ideal_buy": "理想买入点：137.50元（MA5 137.06与MA10 137.13粘合带上方，乖离率收敛至1%以内且缩量止跌）",
+            "secondary_buy": "次优买入点：136.00元（MA20 135.97附近，回踩不破并出现下影线/缩量）",
+            "stop_loss": "止损位：133.50元（有效跌破MA20约1.8%，或收盘价连续两日失守136.0元）",
+            "take_profit": "目标位：146.90元（今日高点压力），有效放量突破后看150.00元整数关口"
+          },
+          "position_strategy": {
+            "suggested_position": "建议仓位：0-2成（空仓者暂0成，回踩确认后首笔不超过1成）",
+            "entry_plan": "分两批：第一批在137.5元附近回踩缩量止跌时建1成；第二批在有效突破146.9元且量能维持（成交量不低于今日0.8倍）时加至2成。现价144.76元一律不建仓。",
+            "risk_control": "单笔亏损上限设为买入价的3%-5%；收盘跌破136.0元无条件减半，跌破133.5元清仓；高位放量长上影或单日跌幅超5%即刻执行止盈止损"
+          },
+          "action_checklist": [
+            "❌ 检查项1：多头排列——MA5（137.06）< MA10（137.13），尚未形成MA5>MA10>MA20",
+            "❌ 检查项2：乖离率合理——MA5乖离率+5.62%，已超5%红线，严禁追高（强势股放宽口径亦不适用）",
+            "✅ 检查项3：量能配合——成交量为昨日2.34倍，放量上涨，短线多头占优",
+            "⚠️ 检查项4：无重大利空——近3日无公司级减持/处罚/业绩变脸新闻，但新闻未命中个股，属“未证实”而非“已排除”",
+            "⚠️ 检查项5：筹码健康——筹码分布数据缺失，获利比例、平均成本、集中度均无法判断",
+            "❌ 检查项6：PE估值合理——动态市盈率约603倍、市净率约11.1倍，估值显著偏高"
+          ]
+        },
+        "phase_decision": {
+          "phase_context": {
+            "phase": "postmarket",
+            "market": "us",
+            "market_local_time": "2026-12-11T22:03:16.257330-05:00",
+            "session_date": "2026-12-11",
+            "effective_daily_bar_date": "2026-12-11",
+            "is_trading_day": true,
+            "is_market_open_now": false,
+            "is_partial_bar": false,
+            "minutes_to_open": null,
+            "minutes_to_close": null,
+            "trigger_source": "cli",
+            "analysis_intent": "auto",
+            "warnings": []
+          },
+          "action_window": "盘后复盘",
+          "immediate_action": "禁止追高",
+          "watch_conditions": [
+            "次日开盘若高开冲146.9-150元且量能萎缩，视为派发，持仓者减半",
+            "若回踩137.0-138.0元区间缩量止跌（量能回落至今日0.6倍以下），视为健康回踩，可启动第一批试探仓",
+            "观察MA5是否上穿MA10，形成MA5>MA10>MA20的多头排列确认",
+            "跌破136.0元（MA20附近）则本轮反弹定性失败，转观望/减仓"
+          ],
+          "next_check_time": "2026-12-14（周一）09:00 ET 盘前竞价与开盘首30分钟量价确认",
+          "confidence_reason": "行情数据为fallback降级来源、技术指标为partial（含盘中实时叠加）、筹码数据完全缺失，按规则置信度不得为高，故定为中；日线与新闻数据可用，方向判断仍具参考性",
+          "data_limitations": [
+            "行情：降级（realtime_provider_fallback），现价与涨跌幅可能非交易所原始快照",
+            "技术：部分可用（intraday_realtime_overlay），量比、换手率缺失，均线与乖离率为近似计算",
+            "筹码：missing（chip_distribution_missing），获利比例/平均成本/集中度无法判断",
+            "新闻：13条结果均未命中个股，无公司级公告，消息面结论仅为“未发现风险”而非“确认无风险”",
+            "quote: fallback"
+          ]
+        },
+        "signal_attribution": {
+          "technical_indicators": 33,
+          "news_sentiment": 12,
+          "fundamentals": 29,
+          "market_conditions": 26,
+          "strongest_bullish_signal": "放量上涨2.34倍且收盘价站上MA5/MA10/MA20全部均线",
+          "strongest_bearish_signal": "MA5乖离率+5.62%超5%红线，且MA5仍低于MA10未成多头排列"
+        },
+        "decision_stability": {
+          "applied": false,
+          "reason": "资金流不可用，未使用资金流校准",
+          "capital_flow_status": "市场资金流服务暂不支持",
+          "current_price": 144.75999450683594,
+          "support": 136.6,
+          "resistance": 146.9,
+          "capital_flow_bias": "unavailable"
+        },
+        "sentiment_score": 45,
+        "operation_advice": "观望",
+        "decision_type": "hold"
+      },
+      "plan": {
+        "idealBuy": 137.5,
+        "secondaryBuy": 136.0,
+        "stopLoss": 133.5,
+        "takeProfit": 146.9
+      },
+      "createdAt": "2026-12-12 03:07:12.740288"
+    },
+    {
+      "code": "APLD",
+      "name": "Applied Digital Corporation",
+      "reportType": "simple",
+      "sentimentScore": 27,
+      "trendPrediction": "看空",
+      "operationAdvice": "减仓",
+      "action": "reduce",
+      "actionLabel": "减仓",
+      "confidenceLevel": "中",
+      "currentPrice": 10.664999961853027,
+      "changePct": -8.38,
+      "modelUsed": "claude-smart-ops",
+      "analysisSummary": "APLD单日重挫8.38%至10.665美元，收于日内低点附近，跌破MA10（13.70）与MA20（13.65），MA5（12.29）下穿MA10形成死叉，均线转为弱势空头。负乖离-13.23%属破位型而非追高风险，平量下跌显示承接乏力。筹码数据缺失，近3日无有效公司新闻。公司仍处亏损（归母-2.37亿美元、ROE-13.62%）。结论：趋势已坏，减仓避险，不抄底。",
+      "keyPoints": "跌破MA10/MA20且MA5死叉，趋势转弱势空头, 单日-8.38%长阴收于日内低点，破位信号明确, 乖离率-13.23%属向下破位，严禁抄底抢反弹, 0.96倍平量下跌，无缩量止跌与承接迹象, 筹码数据缺失+近3日新闻真空，判断依据不完整",
+      "riskWarning": "股价已跌破MA10与MA20，若明日继续失守10.58美元今日低点，将进一步打开下行空间至10.00整数关口；公司TTM亏损、ROE为负，缺乏业绩支撑；当前行情为降级数据、技术面部分可用、筹码数据缺失，实际风险可能高于数据显示；美股无涨跌停限制且支持盘前盘后交易，隔夜与盘前波动可能放大止损滑点。",
+      "newsSummary": "近3日（2026-12-09至2026-12-11）检索结果中无一条命中APLD股票代码或公司全称，全部为Applied Materials相关介绍及词典释义类内容，关联度评分为0，已按时间与相关性规则全部剔除。因此本次舆情面实质为信息真空，不能作为任何看多或看空的依据。",
+      "dashboard": {
+        "core_conclusion": {
+          "one_sentence": "空头破位，持仓者减仓避险，空仓者勿抄底",
+          "signal_type": "🔴卖出信号",
+          "time_sensitivity": "立即行动",
+          "position_advice": {
+            "no_position": "空仓者坚决不参与：股价已跌破MA10（13.70）与MA20（13.65），MA5（12.29）形成压制，均线转为弱势空头，不满足任何买入前提。等股价在10.58-10.00区间缩量止跌、并重新站上MA5上方再评估，首仓不超过1成。",
+            "has_position": "持仓者以保护本金为先：反弹至11.60-12.29（MA5）区间分批减仓；跌破今日低点10.58减至轻仓；有效跌破10.00清仓离场，不在下跌途中补仓摊薄成本。"
+          }
+        },
+        "data_perspective": {
+          "trend_status": {
+            "ma_alignment": "弱势空头：MA5（12.29）< MA10（13.70），MA10略高于MA20（13.65），短期均线已死叉并向下，价格运行于全部均线下方",
+            "is_bullish": false,
+            "trend_score": 35
+          },
+          "price_position": {
+            "current_price": 10.66,
+            "ma5": 12.29,
+            "ma10": 13.7,
+            "ma20": 13.65,
+            "bias_ma5": -13.23,
+            "bias_status": "危险",
+            "support_level": 10.58,
+            "resistance_level": 12.29
+          },
+          "volume_analysis": {
+            "volume_ratio": "数据缺失，无法判断",
+            "volume_status": "平量",
+            "turnover_rate": "数据缺失，无法判断",
+            "volume_meaning": "单日下跌8.38%而成交量仅为昨日0.96倍，属平量下跌，未见恐慌性抛售，但也无缩量止跌或放量承接迹象，说明买盘承接意愿薄弱，反弹缺乏量能基础"
+          },
+          "chip_structure": {},
+          "chip_unavailable_reason": "筹码分布未启用或数据源暂不可用，未纳入筹码判断。"
+        },
+        "intelligence": {
+          "latest_news": "检索区间2026-12-09至2026-12-11：未检索到与Applied Digital Corporation（APLD）直接相关的有效新闻，返回结果均为Applied Materials及词典类无关内容，已全部忽略，本项判定为信息真空。",
+          "risk_alerts": [
+            "技术面风险（2026-12-11）：单日重挫8.38%，高开低走收于10.665美元、逼近当日最低10.582美元，跌破MA10与MA20，MA5下穿MA10形成死叉，趋势结构走坏",
+            "基本面风险（最近报告期2026-08-31）：归母净利润-2.37亿美元、ROE -13.62%，仍处亏损状态，盈利能力尚未验证，无现金分红（TTM股息率0%）",
+            "数据风险（2026-12-11）：行情源为fallback降级、技术面仅部分可用、筹码分布缺失，量比与换手率均无数据，判断依据完整性不足",
+            "舆情风险（2026-12-09至2026-12-11）：近3日无公司层面有效新闻，信息真空期叠加高波动，突发消息不可预判"
+          ],
+          "positive_catalysts": [
+            "技术面（2026-12-11）：RSI约33.2，进入弱势超卖区，短线存在技术性反弹需求，但仅为反弹而非反转",
+            "基本面（最近报告期2026-08-31）：营业收入8.72亿美元，经营活动现金流为正6392万美元，主业仍有现金流入"
+          ],
+          "earnings_outlook": "最近报告期（2026-08-31）营收8.72亿美元、归母净利润-2.37亿美元，仍处于亏损扩张阶段；经营现金流为正但利润端承压。动态市盈率缺失、TTM无分红，估值只能参考PB 1.98倍。近3日无业绩预告或快报披露，业绩预期无法进一步判断。",
+          "sentiment_summary": "舆情信息真空，价格已用一根长阴线表达弱势情绪，短线情绪偏空。"
+        },
+        "battle_plan": {
+          "sniper_points": {
+            "ideal_buy": "暂不买入。首个可观察承接区10.58-10.00美元（今日低点至整数关口），须出现缩量止跌+放量收复MA5（12.29）才可轻仓试单",
+            "secondary_buy": "若反弹后回踩MA10（13.70）不破且均线重新多头排列，方可作为第二买点评估，目前该条件完全不具备",
+            "stop_loss": "持仓者止损位10.58美元（跌破今日低点减至轻仓）；有效跌破10.00美元无条件清仓，最大容忍亏损约8%",
+            "take_profit": "反弹目标11.90美元（今日高点）→12.29美元（MA5压力）；中期压力13.65美元（MA20），到位不追、逢压减仓"
+          },
+          "position_strategy": {
+            "suggested_position": "建议仓位：0成（空仓者）；持仓者降至1-2成以下",
+            "entry_plan": "不抄底、不分批摊薄。观察10.58-10.00区间是否出现缩量止跌（量能明显萎缩且不再创新低），并以收盘价重新站上MA5（12.29）为确认信号，确认后首仓不超过1成，站稳MA10后再加至2成。",
+            "risk_control": "单笔最大回撤容忍8%（10.58→9.79区间已属破位）；跌破10.00清仓不设幻想；反抽至MA5附近遇阻即减，绝不因为超卖而逆势加仓。"
+          },
+          "action_checklist": [
+            "❌ 多头排列：MA5（12.29）< MA10（13.70），死叉向下，非多头排列",
+            "⚠️ 乖离率：-13.23%，虽不构成追高，但属向下破位型负乖离，严禁抄底抢反弹",
+            "⚠️ 量能配合：0.96倍平量下跌，无缩量止跌、无放量承接，量价不配合",
+            "⚠️ 无重大利空：近3日无公司层面有效新闻（信息真空），但技术面已出现破位型利空信号",
+            "⚠️ 筹码健康：筹码分布数据缺失，获利比例、平均成本、集中度均无法判断",
+            "⚠️ PE估值：动态PE缺失，公司TTM归母净利润为负、ROE -13.62%，仅PB 1.98倍可参考，估值合理性无法确认"
+          ]
+        },
+        "phase_decision": {
+          "phase_context": {
+            "phase": "postmarket",
+            "market": "us",
+            "market_local_time": "2026-12-11T22:03:16.257330-05:00",
+            "session_date": "2026-12-11",
+            "effective_daily_bar_date": "2026-12-11",
+            "is_trading_day": true,
+            "is_market_open_now": false,
+            "is_partial_bar": false,
+            "minutes_to_open": null,
+            "minutes_to_close": null,
+            "trigger_source": "cli",
+            "analysis_intent": "auto",
+            "warnings": []
+          },
+          "action_window": "盘后复盘",
+          "immediate_action": "止损止盈预警",
+          "watch_conditions": [
+            "明日能否守住10.58美元今日低点，若低开直接跌破则确认破位延续",
+            "是否出现缩量止跌（量能明显低于今日3127万股）并收出下影线小实体K线",
+            "反抽能否收复MA5（12.29美元），未收复前一切反弹仅视为弱势反抽",
+            "MA10与MA20是否正式下穿形成空头排列，若形成则中期趋势进一步恶化",
+            "盘前盘后是否出现公司层面公告（融资、增发、客户合同等）打破当前信息真空"
+          ],
+          "next_check_time": "2026-12-12 美股盘前 08:00（ET）查看盘前报价与公告，开盘后30分钟再次确认量价",
+          "confidence_reason": "行情为fallback降级数据、技术面仅部分可用（intraday_realtime_overlay）、筹码分布缺失，量比与换手率均无数据，故置信度定为中，不给予高置信度。",
+          "data_limitations": [
+            "行情数据降级（realtime_provider_fallback），最新价与成交额可能存在偏差",
+            "技术指标为部分可用（intraday_realtime_overlay），量比/换手率缺失",
+            "筹码分布数据缺失，获利比例、平均成本、集中度无法参与判断",
+            "新闻检索结果与标的无关，舆情面实际为信息真空，无法做事件驱动判断",
+            "quote: fallback"
+          ]
+        },
+        "signal_attribution": {
+          "technical_indicators": 50,
+          "news_sentiment": 5,
+          "fundamentals": 20,
+          "market_conditions": 25,
+          "strongest_bullish_signal": "RSI约33.2进入弱势超卖区，短线存在技术性反弹需求",
+          "strongest_bearish_signal": "高开低走长阴下跌8.38%并跌破MA10/MA20、MA5死叉，弱势空头排列确立"
+        },
+        "decision_stability": {
+          "applied": false,
+          "reason": "资金流不可用，未使用资金流校准",
+          "capital_flow_status": "市场资金流服务暂不支持",
+          "current_price": 10.664999961853027,
+          "support": 10.58,
+          "resistance": 12.29,
+          "capital_flow_bias": "unavailable"
+        },
+        "sentiment_score": 27,
+        "operation_advice": "减仓",
+        "decision_type": "sell"
+      },
+      "plan": {
+        "idealBuy": 10.0,
+        "secondaryBuy": null,
+        "stopLoss": 10.58,
+        "takeProfit": 11.9
+      },
+      "createdAt": "2026-12-12 03:07:56.862842"
+    },
+    {
+      "code": "AAPL",
+      "name": "Apple Inc.",
+      "reportType": "simple",
+      "sentimentScore": 35,
+      "trendPrediction": "看空",
+      "operationAdvice": "减仓",
+      "action": "reduce",
+      "actionLabel": "减仓",
+      "confidenceLevel": "中",
+      "currentPrice": 338.6499938964844,
+      "changePct": -0.81,
+      "modelUsed": "claude-smart-ops",
+      "analysisSummary": "AAPL现价338.65美元，MA5<MA10<MA20空头排列，价格失守全部均线，DIF下穿零轴、趋势转弱，系统评分仅37分。乖离率-2.45%虽未超跌但方向向下，量能小幅放大抛压略增。PE37.7偏高，筹码数据缺失。近3日无实质利好利空。整体属下行趋势中的弱势整理，空仓者观望、持仓者反弹减仓，严守335止损。",
+      "keyPoints": "均线空头排列,失守MA20,下跌小幅放量,DIF下穿零轴,PE偏高",
+      "riskWarning": "空头趋势中的反弹可能反复；若跌破335.00前低将打开进一步下行空间；PE37.7处历史偏高区间；筹码数据缺失无法评估套牢盘；当前行情为降级来源，判断存在数据局限。",
+      "newsSummary": "近3日仅见官网产品与分期促销等背景信息，无实质业绩、合同或政策层面消息。",
+      "dashboard": {
+        "core_conclusion": {
+          "one_sentence": "空头排列失守均线，反弹减仓、空仓观望",
+          "signal_type": "🔴卖出信号",
+          "time_sensitivity": "本周内",
+          "position_advice": {
+            "no_position": "空仓者暂不介入，均线空头排列不符合趋势交易入场条件；待放量站上MA5（347.17）并重回多头排列后再评估。",
+            "has_position": "持仓者逢反弹至MA5/MA10（347-348）附近减仓，跌破335.00坚决止损，切勿摊低成本。"
+          }
+        },
+        "data_perspective": {
+          "trend_status": {
+            "ma_alignment": "空头排列，MA5(347.17)<MA10(348.47)<MA20(350.36)，价格失守全部均线",
+            "is_bullish": false,
+            "trend_score": 25
+          },
+          "price_position": {
+            "current_price": 338.65,
+            "ma5": 347.17,
+            "ma10": 348.47,
+            "ma20": 350.36,
+            "bias_ma5": -2.45,
+            "bias_status": "安全",
+            "support_level": 335.0,
+            "resistance_level": 347.17
+          },
+          "volume_analysis": {
+            "volume_ratio": null,
+            "volume_status": "平量偏放",
+            "turnover_rate": null,
+            "volume_meaning": "成交量为昨日1.03倍、价格下跌0.81%，属下跌小幅放量，抛压略增但尚未失控，量比与换手率数据缺失。"
+          },
+          "chip_structure": {},
+          "chip_unavailable_reason": "筹码分布未启用或数据源暂不可用，未纳入筹码判断。"
+        },
+        "intelligence": {
+          "latest_news": "【最新消息】2026-12-11 Apple官网推出Apple Upgrade分期租赁促销，属官网推广类背景信息，对股价无实质影响。",
+          "risk_alerts": [
+            "近3日（截至2026-12-11）未见减持、监管处罚、业绩变脸等实质性利空，风险排查以技术面走弱为主。"
+          ],
+          "positive_catalysts": [
+            "近3日（截至2026-12-11）无实质性业绩或政策利好，搜索结果多为官网产品推广类背景信息。"
+          ],
+          "earnings_outlook": "结构化财报显示最近报告期2026-09-30，滚动营收约4788亿美元、经营现金流约281亿美元，ROE 142%受大规模回购导致净资产偏薄影响已失真，需谨慎解读；当前无新的业绩预告数据。",
+          "sentiment_summary": "舆情平淡，无实质催化，情绪跟随技术面偏空。"
+        },
+        "battle_plan": {
+          "sniper_points": {
+            "ideal_buy": "暂不买入；若放量站上MA5 347.17并重回多头排列，347.20附近方可轻仓试探",
+            "secondary_buy": "回踩335.00-336.00前低支撑且缩量企稳可纳入观察（须趋势修复确认）",
+            "stop_loss": "跌破335.00（今日低点338.15下方）坚决止损离场",
+            "take_profit": "反弹至348.47（MA10）/350.36（MA20）附近逢高减仓"
+          },
+          "position_strategy": {
+            "suggested_position": "建议仓位：空仓者0成；持仓者降至2-3成",
+            "entry_plan": "空头排列期间不主动建仓，等待价格放量收复MA5且均线转多后分批介入。",
+            "risk_control": "严守335.00止损，反弹到均线压力位先减仓，不追高、不摊平。"
+          },
+          "action_checklist": [
+            "❌ 多头排列：MA5<MA10<MA20，空头排列不符合入场条件",
+            "⚠️ 乖离率：-2.45%未追高，但方向向下属弱势贴线",
+            "⚠️ 量能配合：下跌小幅放量（1.03倍），非缩量企稳",
+            "✅ 无重大利空：近3日未见减持/处罚/业绩变脸",
+            "⚠️ 筹码健康：筹码数据缺失，无法判断",
+            "⚠️ PE估值：动态PE 37.7倍处历史偏高区间"
+          ]
+        },
+        "phase_decision": {
+          "phase_context": {
+            "phase": "postmarket",
+            "market": "us",
+            "market_local_time": "2026-12-11T22:03:16.257330-05:00",
+            "session_date": "2026-12-11",
+            "effective_daily_bar_date": "2026-12-11",
+            "is_trading_day": true,
+            "is_market_open_now": false,
+            "is_partial_bar": false,
+            "minutes_to_open": null,
+            "minutes_to_close": null,
+            "trigger_source": "cli",
+            "analysis_intent": "auto",
+            "warnings": []
+          },
+          "action_window": "盘后复盘",
+          "immediate_action": "止损止盈预警",
+          "watch_conditions": [
+            "能否放量站上MA5 347.17并收复MA10/MA20",
+            "335.00前低支撑是否守住",
+            "RSI 38.2能否形成有效超跌反弹",
+            "成交量是否转为缩量企稳或放量突破"
+          ],
+          "next_check_time": "2026-12-14 开盘前后（美东时间）",
+          "confidence_reason": "行情为fallback降级、技术面为partial部分可用、筹码数据缺失，数据质量有限，故置信度定为中。",
+          "data_limitations": [
+            "行情数据为fallback降级来源",
+            "技术指标部分可用（盘后叠加）",
+            "筹码分布缺失，无法评估套牢与获利结构",
+            "quote: fallback",
+            "technical: partial"
+          ]
+        },
+        "signal_attribution": {
+          "technical_indicators": 65,
+          "news_sentiment": 5,
+          "fundamentals": 15,
+          "market_conditions": 15,
+          "strongest_bullish_signal": "价格贴近MA5下方、RSI 38.2偏弱存在超跌反弹动能",
+          "strongest_bearish_signal": "均线空头排列且DIF下穿零轴，趋势转弱"
+        },
+        "decision_stability": {
+          "applied": false,
+          "reason": "资金流不可用，未使用资金流校准",
+          "capital_flow_status": "市场资金流服务暂不支持",
+          "current_price": 338.6499938964844,
+          "support": 335.0,
+          "resistance": 347.17,
+          "capital_flow_bias": "unavailable"
+        },
+        "sentiment_score": 35,
+        "operation_advice": "减仓",
+        "decision_type": "sell"
+      },
+      "plan": {
+        "idealBuy": 347.2,
+        "secondaryBuy": 336.0,
+        "stopLoss": 335.0,
+        "takeProfit": 348.47
+      },
+      "createdAt": "2026-12-12 03:08:35.974142"
+    }
+  ],
+  "crypto": [
+    {
+      "coin": "BTC",
+      "symbol": "BTC-USD",
+      "name": "比特币",
+      "price": 47429.23828125,
+      "prevClose": 46876.62890625,
+      "changePct": 1.18,
+      "trend": "TrendStatus.BEAR",
+      "metrics": {
+        "现价": 47429.23828125,
+        "今日涨跌幅%": 1.18,
+        "MA5": 47885.38984375,
+        "MA10": 48584.140625,
+        "MA20": 54356.9748046875,
+        "MA60": 68424.93919270833,
+        "RSI6": 37.828140720432856,
+        "RSI12": 32.438868888978064,
+        "MACD DIF": -5483.228947955773,
+        "MACD DEA": -5397.181780609627
+      },
+      "high20": 64478.36328125,
+      "low20": 40863.9296875,
+      "avgVol20": 42267054846.75,
+      "lastDate": "2026-12-12",
+      "markdown": "### 💭 一句话结论\n趋势仍偏空，价格在均线下方沿 40863 前低附近震荡，反弹至 47890–48580 时承压概率大。\n\n### 📌 核心结论\n- 方向：看空（弱势反弹，并非反转）\n- 评分：34\n- 一句风险提示：RSI6、RSI12 已降至 32–38，超卖反弹随时可能出现，不宜在支撑附近追空。\n\n### 📈 关键价位\n- 支撑：40863.93（依据：近 20 日最低）\n- 压力：47890（MA5）至 48580（MA10），上方强压为 54360（MA20）\n- 失效条件：日线收盘站上 48580（MA10），则短线空头判断失效；收复 54360（MA20），则中期空头结构失效\n\n### ⚡ 策略\n- 进场思路：当前价格距 40863 支撑仅约 14%，且 RSI 偏超卖，不宜在低位追空；等待反弹至 47890–48580 阻力带，出现上影或量能不足的滞涨信号后再考虑做空；如果先回踩 40863 并能放量收阳企稳，可视为短线反弹信号（仅限短线）\n- 止损参考：49500（MA5、MA10 上方）\n- 目标位：44500，再看 40863\n\n> 仅为技术面参考，不构成投资建议。"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETH-USD",
+      "name": "以太坊",
+      "price": 1455.9100341796875,
+      "prevClose": 1448.0616455078125,
+      "changePct": 0.54,
+      "trend": "TrendStatus.BEAR",
+      "metrics": {
+        "现价": 1455.9100341796875,
+        "今日涨跌幅%": 0.54,
+        "MA5": 1456.9020751953126,
+        "MA10": 1471.1990234375,
+        "MA20": 1574.2288635253906,
+        "MA60": 1981.946396891276,
+        "RSI6": 41.31439436750885,
+        "RSI12": 35.380050855083496,
+        "MACD DIF": -128.74816288714078,
+        "MACD DEA": -138.1944746421359
+      },
+      "high20": 1842.1920166015625,
+      "low20": 1245.5218505859375,
+      "avgVol20": 14248222544.75,
+      "lastDate": "2026-12-12",
+      "markdown": "### 💭 一句话结论\n空头排列中的弱势反弹，MA5 1457 与 MA10 1471 构成压力，反弹后仍偏空。\n\n### 📌 核心结论\n- 方向：看空（短线震荡反弹，中期仍偏空）\n- 评分：32\n- 一句风险提示：MACD 的 DIF（-128.7）高于 DEA（-138.2），已形成金叉，短线反弹若放量突破 MA20 1574，则空头结构需要重新评估。\n\n### 📈 关键价位\n- 支撑：1245.52（依据：近 20 日最低价，也是重要前低）；短线参考 MA5 1457 附近，一旦跌破，涨势便转弱\n- 压力：1471（依据：MA10）；其上为 1574（依据：MA20，也是中期空头结构的分水岭）\n- 失效条件：日线放量收盘并站稳 1574（MA20）之上，则看空判断作废；若直接跌破 1245.52 前低，则视为空头加速，而非失效\n\n### ⚡ 策略\n- 进场思路：优先等待反弹至 1470–1500 区间、出现滞涨或转弱 K 线（长上影、吞没）后再考虑看空；若价格先回踩 1245–1300 区间且缩量企稳，只做短线反弹，不逆势加仓\n- 止损参考：1490（MA10 上方），严格设在 1574 之上\n- 目标位：1300，其次 1245.52\n\n> 仅为技术面参考，不构成投资建议。"
+    }
+  ]
+}

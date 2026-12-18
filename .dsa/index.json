@@ -1,13 +1,28 @@
 {
-  "generatedAt": 1797525053583,
+  "generatedAt": 1797610413942,
   "reportsPath": ".dsa",
   "source": "action",
   "reports": [
     {
+      "name": "report_20261218.md",
+      "path": "report_20261218.md",
+      "date": "2026-12-18",
+      "updatedAt": 1797610413937,
+      "symbols": [
+        "AAPL",
+        "BTC",
+        "ETH",
+        "MSFT",
+        "MU",
+        "NVDA"
+      ],
+      "dataPath": "report_20261218.json"
+    },
+    {
       "name": "report_20261217.md",
       "path": "report_20261217.md",
       "date": "2026-12-17",
-      "updatedAt": 1797525053578,
+      "updatedAt": 1797610413937,
       "symbols": [
         "AAPL",
         "APLD",
@@ -24,7 +39,7 @@
       "name": "report_20261216.md",
       "path": "report_20261216.md",
       "date": "2026-12-16",
-      "updatedAt": 1797525053578,
+      "updatedAt": 1797610413937,
       "symbols": [
         "AAPL",
         "BTC",
@@ -41,7 +56,7 @@
       "name": "report_20261215.md",
       "path": "report_20261215.md",
       "date": "2026-12-15",
-      "updatedAt": 1797525053578,
+      "updatedAt": 1797610413937,
       "symbols": [
         "AAPL",
         "APLD",
@@ -59,7 +74,7 @@
       "name": "report_20261212.md",
       "path": "report_20261212.md",
       "date": "2026-12-12",
-      "updatedAt": 1797525053577,
+      "updatedAt": 1797610413937,
       "symbols": [
         "AAPL",
         "APLD",
@@ -77,7 +92,7 @@
       "name": "report_20261211.md",
       "path": "report_20261211.md",
       "date": "2026-12-11",
-      "updatedAt": 1797525053577,
+      "updatedAt": 1797610413936,
       "symbols": [
         "AAPL",
         "APLD",
@@ -95,7 +110,7 @@
       "name": "report_20261210.md",
       "path": "report_20261210.md",
       "date": "2026-12-10",
-      "updatedAt": 1797525053577,
+      "updatedAt": 1797610413936,
       "symbols": [
         "AAPL",
         "APLD",
@@ -112,7 +127,7 @@
       "name": "report_20261208.md",
       "path": "report_20261208.md",
       "date": "2026-12-08",
-      "updatedAt": 1797525053577,
+      "updatedAt": 1797610413936,
       "symbols": [
         "AAPL",
         "APLD",
@@ -130,7 +145,7 @@
       "name": "report_20261207.md",
       "path": "report_20261207.md",
       "date": "2026-12-07",
-      "updatedAt": 1797525053577,
+      "updatedAt": 1797610413936,
       "symbols": [
         "AAPL",
         "APLD",
@@ -148,7 +163,7 @@
       "name": "report_20261204.md",
       "path": "report_20261204.md",
       "date": "2026-12-04",
-      "updatedAt": 1797525053576,
+      "updatedAt": 1797610413936,
       "symbols": [
         "AAPL",
         "APLD",
@@ -166,7 +181,7 @@
       "name": "report_20261203.md",
       "path": "report_20261203.md",
       "date": "2026-12-03",
-      "updatedAt": 1797525053576,
+      "updatedAt": 1797610413935,
       "symbols": [
         "AAPL",
         "APLD",
@@ -184,7 +199,7 @@
       "name": "report_20261202.md",
       "path": "report_20261202.md",
       "date": "2026-12-02",
-      "updatedAt": 1797525053576,
+      "updatedAt": 1797610413935,
       "symbols": [
         "AAPL",
         "APLD",
@@ -202,7 +217,7 @@
       "name": "report_20261130.md",
       "path": "report_20261130.md",
       "date": "2026-11-30",
-      "updatedAt": 1797525053576,
+      "updatedAt": 1797610413935,
       "symbols": [
         "AAPL",
         "APLD",
@@ -220,7 +235,7 @@
       "name": "report_20261127.md",
       "path": "report_20261127.md",
       "date": "2026-11-27",
-      "updatedAt": 1797525053576,
+      "updatedAt": 1797610413935,
       "symbols": [
         "AAPL",
         "APLD",
@@ -238,7 +253,7 @@
       "name": "report_20261126.md",
       "path": "report_20261126.md",
       "date": "2026-11-26",
-      "updatedAt": 1797525053575,
+      "updatedAt": 1797610413935,
       "symbols": [
         "BTC",
         "ETH"
@@ -249,7 +264,7 @@
       "name": "report_20261125.md",
       "path": "report_20261125.md",
       "date": "2026-11-25",
-      "updatedAt": 1797525053575,
+      "updatedAt": 1797610413934,
       "symbols": [
         "AAPL",
         "APLD",
@@ -268,7 +283,7 @@
       "name": "report_20261124.md",
       "path": "report_20261124.md",
       "date": "2026-11-24",
-      "updatedAt": 1797525053575,
+      "updatedAt": 1797610413934,
       "symbols": [
         "AAPL",
         "APLD",
@@ -287,7 +302,7 @@
       "name": "report_20261123.md",
       "path": "report_20261123.md",
       "date": "2026-11-23",
-      "updatedAt": 1797525053575,
+      "updatedAt": 1797610413934,
       "symbols": [
         "AAPL",
         "APLD",
@@ -306,7 +321,7 @@
       "name": "report_20261120.md",
       "path": "report_20261120.md",
       "date": "2026-11-20",
-      "updatedAt": 1797525053574,
+      "updatedAt": 1797610413934,
       "symbols": [
         "AAPL",
         "APLD",
@@ -324,7 +339,7 @@
       "name": "report_20261119.md",
       "path": "report_20261119.md",
       "date": "2026-11-19",
-      "updatedAt": 1797525053574,
+      "updatedAt": 1797610413934,
       "symbols": [
         "APLD",
         "BTC",
@@ -341,7 +356,7 @@
       "name": "report_20261118.md",
       "path": "report_20261118.md",
       "date": "2026-11-18",
-      "updatedAt": 1797525053574,
+      "updatedAt": 1797610413933,
       "symbols": [
         "AAPL",
         "APLD",
@@ -359,7 +374,7 @@
       "name": "report_20261117.md",
       "path": "report_20261117.md",
       "date": "2026-11-17",
-      "updatedAt": 1797525053574,
+      "updatedAt": 1797610413933,
       "symbols": [
         "AAPL",
         "APLD",
@@ -377,7 +392,7 @@
       "name": "report_20261116.md",
       "path": "report_20261116.md",
       "date": "2026-11-16",
-      "updatedAt": 1797525053574,
+      "updatedAt": 1797610413933,
       "symbols": [
         "AAPL",
         "APLD",
@@ -393,133 +408,133 @@
       "name": "market_review_20261217.md",
       "path": "market_review_20261217.md",
       "date": "2026-12-17",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413933,
       "symbols": []
     },
     {
       "name": "market_review_20261216.md",
       "path": "market_review_20261216.md",
       "date": "2026-12-16",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413933,
       "symbols": []
     },
     {
       "name": "market_review_20261215.md",
       "path": "market_review_20261215.md",
       "date": "2026-12-15",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413933,
       "symbols": []
     },
     {
       "name": "market_review_20261211.md",
       "path": "market_review_20261211.md",
       "date": "2026-12-11",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261210.md",
       "path": "market_review_20261210.md",
       "date": "2026-12-10",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261208.md",
       "path": "market_review_20261208.md",
       "date": "2026-12-08",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261207.md",
       "path": "market_review_20261207.md",
       "date": "2026-12-07",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261203.md",
       "path": "market_review_20261203.md",
       "date": "2026-12-03",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261202.md",
       "path": "market_review_20261202.md",
       "date": "2026-12-02",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261130.md",
       "path": "market_review_20261130.md",
       "date": "2026-11-30",
-      "updatedAt": 1797525053573,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261126.md",
       "path": "market_review_20261126.md",
       "date": "2026-11-26",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261125.md",
       "path": "market_review_20261125.md",
       "date": "2026-11-25",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261124.md",
       "path": "market_review_20261124.md",
       "date": "2026-11-24",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413932,
       "symbols": []
     },
     {
       "name": "market_review_20261123.md",
       "path": "market_review_20261123.md",
       "date": "2026-11-23",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413931,
       "symbols": []
     },
     {
       "name": "market_review_20261120.md",
       "path": "market_review_20261120.md",
       "date": "2026-11-20",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413931,
       "symbols": []
     },
     {
       "name": "market_review_20261119.md",
       "path": "market_review_20261119.md",
       "date": "2026-11-19",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413931,
       "symbols": []
     },
     {
       "name": "market_review_20261118.md",
       "path": "market_review_20261118.md",
       "date": "2026-11-18",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413931,
       "symbols": []
     },
     {
       "name": "market_review_20261117.md",
       "path": "market_review_20261117.md",
       "date": "2026-11-17",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413931,
       "symbols": []
     },
     {
       "name": "market_review_20261116.md",
       "path": "market_review_20261116.md",
       "date": "2026-11-16",
-      "updatedAt": 1797525053572,
+      "updatedAt": 1797610413931,
       "symbols": []
     }
   ]
